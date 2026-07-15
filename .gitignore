@@ -1,0 +1,41 @@
+# ---- macOS ----
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ---- IDE / editors ----
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# ---- Android / Gradle (native/) ----
+native/.gradle/
+native/build/
+native/app/build/
+native/captures/
+native/.cxx/
+# Host-specific SDK path — never commit
+native/local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+# Keep the wrapper jar committed (do NOT ignore gradle/wrapper/gradle-wrapper.jar)
+
+# ---- Kotlin / JVM ----
+*.class
+*.log
+*.hprof
+
+# ---- Bundled starter books (fetched by scripts/fetch-starter-books.sh) ----
+# These are downloaded from Project Gutenberg, not authored here. Regenerate with
+# the script rather than committing large text blobs. Remove this block if you'd
+# rather vendor them for reproducible offline builds.
+native/app/src/main/assets/books/*.txt
+
+# ---- Toolchain download artifacts ----
+*.tar.gz
+*.zip

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pure-Compose app: a bare framework NoActionBar theme, no com.google.android.material
+         dependency. Compose supplies all real theming (MaterialTheme in MainActivity). -->
+    <style name="Theme.Reader" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar" />
+</resources>

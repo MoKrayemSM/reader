@@ -1,0 +1,8 @@
+.gradle/
+build/
+/local.properties
+/captures/
+.cxx/
+*.apk
+*.keystore
+# Wrapper jar is committed on purpose (see gradle/wrapper/).
